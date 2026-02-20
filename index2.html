@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Car Showroom</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+header {
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: gold;
+}
+
+nav {
+    text-align: center;
+    background-color: #222;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.hero {
+    background-image: url('https://images.unsplash.com/photo-1555215695-3004980ad54b');
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h2 {
+    background-color: rgba(0,0,0,0.6);
+    padding: 20px;
+    color: gold;
+}
+
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+.cars {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: #222;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px;
+    color: gold;
+}
+
+.card p {
+    padding: 0 10px 10px;
+}
+
+footer {
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+    color: gray;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Luxury Car Showroom</h1>
+<p>Audi | BMW | Rolls Royce</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Cars</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>Welcome to Premium Car Collection</h2>
+</div>
+
+<div class="section">
+<h2>Our Luxury Cars</h2>
+
+<div class="cars">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a">
+<h3>Audi R8</h3>
+<p>Price: ₹2.30 Crore<br>Engine: V10<br>Top Speed: 330 km/h</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1556189250-72ba954cfc2b">
+<h3>BMW M4</h3>
+<p>Price: ₹1.50 Crore<br>Engine: Twin Turbo<br>Top Speed: 290 km/h</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1632245889029-e406faaa34cd">
+<h3>Rolls Royce Phantom</h3>
+<p>Price: ₹9.50 Crore<br>Engine: V12<br>Top Speed: 250 km/h</p>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Luxury Car Showroom | Designed by Neel Patel</p>
+</footer>
+
+</body>
+</html>
